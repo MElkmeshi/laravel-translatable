@@ -1,0 +1,9 @@
+{
+  "ports": "spatie/laravel-translatable",
+  "parity": "partial",
+  "missing": [
+    "Nested JSON keys (setTranslation('nested->field', ...))",
+    "Mutators and accessors on translated attributes",
+    "usingLocale / setLocale on a model instance"
+  ]
+}
